@@ -1,0 +1,157 @@
+
+2026-04-30 11:28:00,468 | INFO | __main__ | Agent started | goal=生成适合短视频平台的内容 | count=5
+2026-04-30 11:28:00,469 | INFO | agent.brain | Brain received goal | goal=生成适合短视频平台的内容 | count=5
+2026-04-30 11:28:00,469 | INFO | agent.planner | Planner created workflow | goal=生成适合短视频平台的内容 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:28:00,469 | INFO | agent.brain | Plan created | steps=topic -> script -> image -> video
+2026-04-30 11:28:00,469 | INFO | agent.executor | Starting content item | index=1 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:28:00,469 | INFO | agent.executor | Executing step | index=1 | step=topic
+2026-04-30 11:28:00,469 | INFO | agent.executor | Executing step | index=1 | step=script
+2026-04-30 11:28:00,469 | INFO | tools.ai_writer | Generating script | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | use_openai=False
+2026-04-30 11:28:00,469 | INFO | agent.executor | Executing step | index=1 | step=image
+2026-04-30 11:28:00,471 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_001.png
+2026-04-30 11:28:00,471 | INFO | agent.executor | Executing step | index=1 | step=video
+2026-04-30 11:28:00,472 | INFO | tools.video_tool | Video generated | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_001.mp4
+2026-04-30 11:28:00,472 | INFO | agent.executor | Content item generated | index=1 | result={'topic': '短视频选题 1：生成适合短视频平台的内容的实用方法', 'script': '开场：你是否也在关注「短视频选题 1：生成适合短视频平台的内容的实用方法」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_001.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_001.mp4'}
+2026-04-30 11:28:00,473 | INFO | agent.executor | Starting content item | index=2 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:28:00,473 | INFO | agent.executor | Executing step | index=2 | step=topic
+2026-04-30 11:28:00,473 | INFO | agent.executor | Executing step | index=2 | step=script
+2026-04-30 11:28:00,473 | INFO | tools.ai_writer | Generating script | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | use_openai=False
+2026-04-30 11:28:00,473 | INFO | agent.executor | Executing step | index=2 | step=image
+2026-04-30 11:28:00,474 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_002.png
+2026-04-30 11:28:00,474 | INFO | agent.executor | Executing step | index=2 | step=video
+2026-04-30 11:28:00,475 | INFO | tools.video_tool | Video generated | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_002.mp4
+2026-04-30 11:28:00,475 | INFO | agent.executor | Content item generated | index=2 | result={'topic': '短视频选题 2：生成适合短视频平台的内容的避坑指南', 'script': '开场：你是否也在关注「短视频选题 2：生成适合短视频平台的内容的避坑指南」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_002.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_002.mp4'}
+2026-04-30 11:28:00,475 | INFO | agent.executor | Starting content item | index=3 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:28:00,475 | INFO | agent.executor | Executing step | index=3 | step=topic
+2026-04-30 11:28:00,475 | INFO | agent.executor | Executing step | index=3 | step=script
+2026-04-30 11:28:00,475 | INFO | tools.ai_writer | Generating script | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | use_openai=False
+2026-04-30 11:28:00,475 | INFO | agent.executor | Executing step | index=3 | step=image
+2026-04-30 11:28:00,477 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_003.png
+2026-04-30 11:28:00,477 | INFO | agent.executor | Executing step | index=3 | step=video
+2026-04-30 11:28:00,479 | INFO | tools.video_tool | Video generated | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_003.mp4
+2026-04-30 11:28:00,479 | INFO | agent.executor | Content item generated | index=3 | result={'topic': '短视频选题 3：生成适合短视频平台的内容的新手入门', 'script': '开场：你是否也在关注「短视频选题 3：生成适合短视频平台的内容的新手入门」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_003.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_003.mp4'}
+2026-04-30 11:28:00,479 | INFO | agent.executor | Starting content item | index=4 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:28:00,479 | INFO | agent.executor | Executing step | index=4 | step=topic
+2026-04-30 11:28:00,479 | INFO | agent.executor | Executing step | index=4 | step=script
+2026-04-30 11:28:00,479 | INFO | tools.ai_writer | Generating script | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | use_openai=False
+2026-04-30 11:28:00,479 | INFO | agent.executor | Executing step | index=4 | step=image
+2026-04-30 11:28:00,480 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_004.png
+2026-04-30 11:28:00,480 | INFO | agent.executor | Executing step | index=4 | step=video
+2026-04-30 11:28:00,480 | INFO | tools.video_tool | Video generated | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_004.mp4
+2026-04-30 11:28:00,480 | INFO | agent.executor | Content item generated | index=4 | result={'topic': '短视频选题 4：生成适合短视频平台的内容的高效流程', 'script': '开场：你是否也在关注「短视频选题 4：生成适合短视频平台的内容的高效流程」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_004.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_004.mp4'}
+2026-04-30 11:28:00,480 | INFO | agent.executor | Starting content item | index=5 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:28:00,480 | INFO | agent.executor | Executing step | index=5 | step=topic
+2026-04-30 11:28:00,480 | INFO | agent.executor | Executing step | index=5 | step=script
+2026-04-30 11:28:00,480 | INFO | tools.ai_writer | Generating script | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | use_openai=False
+2026-04-30 11:28:00,480 | INFO | agent.executor | Executing step | index=5 | step=image
+2026-04-30 11:28:00,482 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_005.png
+2026-04-30 11:28:00,482 | INFO | agent.executor | Executing step | index=5 | step=video
+2026-04-30 11:28:00,483 | INFO | tools.video_tool | Video generated | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_005.mp4
+2026-04-30 11:28:00,483 | INFO | agent.executor | Content item generated | index=5 | result={'topic': '短视频选题 5：生成适合短视频平台的内容的案例拆解', 'script': '开场：你是否也在关注「短视频选题 5：生成适合短视频平台的内容的案例拆解」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_005.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_005.mp4'}
+2026-04-30 11:28:00,483 | INFO | agent.executor | All content items generated | total=5
+2026-04-30 11:28:00,483 | INFO | agent.brain | Execution completed | generated=5
+2026-04-30 11:28:00,485 | INFO | __main__ | Agent finished | output=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\data.json | items=5
+2026-04-30 11:30:25,261 | INFO | __main__ | Agent started | goal=生成适合短视频平台的内容 | count=5
+2026-04-30 11:30:25,263 | INFO | agent.brain | Brain received goal | goal=生成适合短视频平台的内容 | count=5
+2026-04-30 11:30:25,263 | INFO | agent.planner | Planner created workflow | goal=生成适合短视频平台的内容 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:25,263 | INFO | agent.brain | Plan created | steps=topic -> script -> image -> video
+2026-04-30 11:30:25,263 | INFO | agent.executor | Starting content item | index=1 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:25,263 | INFO | agent.executor | Executing step | index=1 | step=topic
+2026-04-30 11:30:25,263 | INFO | agent.executor | Executing step | index=1 | step=script
+2026-04-30 11:30:25,263 | INFO | tools.ai_writer | Generating script | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | use_openai=False
+2026-04-30 11:30:25,263 | INFO | agent.executor | Executing step | index=1 | step=image
+2026-04-30 11:30:25,264 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_001.png
+2026-04-30 11:30:25,264 | INFO | agent.executor | Executing step | index=1 | step=video
+2026-04-30 11:30:25,266 | INFO | tools.video_tool | Video generated | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_001.mp4
+2026-04-30 11:30:25,267 | INFO | agent.executor | Content item generated | index=1 | result={'topic': '短视频选题 1：生成适合短视频平台的内容的实用方法', 'script': '开场：你是否也在关注「短视频选题 1：生成适合短视频平台的内容的实用方法」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_001.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_001.mp4'}
+2026-04-30 11:30:25,267 | INFO | agent.executor | Starting content item | index=2 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:25,267 | INFO | agent.executor | Executing step | index=2 | step=topic
+2026-04-30 11:30:25,268 | INFO | agent.executor | Executing step | index=2 | step=script
+2026-04-30 11:30:25,268 | INFO | tools.ai_writer | Generating script | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | use_openai=False
+2026-04-30 11:30:25,268 | INFO | agent.executor | Executing step | index=2 | step=image
+2026-04-30 11:30:25,269 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_002.png
+2026-04-30 11:30:25,269 | INFO | agent.executor | Executing step | index=2 | step=video
+2026-04-30 11:30:25,270 | INFO | tools.video_tool | Video generated | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_002.mp4
+2026-04-30 11:30:25,270 | INFO | agent.executor | Content item generated | index=2 | result={'topic': '短视频选题 2：生成适合短视频平台的内容的避坑指南', 'script': '开场：你是否也在关注「短视频选题 2：生成适合短视频平台的内容的避坑指南」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_002.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_002.mp4'}
+2026-04-30 11:30:25,270 | INFO | agent.executor | Starting content item | index=3 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:25,270 | INFO | agent.executor | Executing step | index=3 | step=topic
+2026-04-30 11:30:25,272 | INFO | agent.executor | Executing step | index=3 | step=script
+2026-04-30 11:30:25,272 | INFO | tools.ai_writer | Generating script | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | use_openai=False
+2026-04-30 11:30:25,272 | INFO | agent.executor | Executing step | index=3 | step=image
+2026-04-30 11:30:25,272 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_003.png
+2026-04-30 11:30:25,272 | INFO | agent.executor | Executing step | index=3 | step=video
+2026-04-30 11:30:25,274 | INFO | tools.video_tool | Video generated | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_003.mp4
+2026-04-30 11:30:25,274 | INFO | agent.executor | Content item generated | index=3 | result={'topic': '短视频选题 3：生成适合短视频平台的内容的新手入门', 'script': '开场：你是否也在关注「短视频选题 3：生成适合短视频平台的内容的新手入门」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_003.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_003.mp4'}
+2026-04-30 11:30:25,274 | INFO | agent.executor | Starting content item | index=4 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:25,274 | INFO | agent.executor | Executing step | index=4 | step=topic
+2026-04-30 11:30:25,274 | INFO | agent.executor | Executing step | index=4 | step=script
+2026-04-30 11:30:25,274 | INFO | tools.ai_writer | Generating script | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | use_openai=False
+2026-04-30 11:30:25,274 | INFO | agent.executor | Executing step | index=4 | step=image
+2026-04-30 11:30:25,276 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_004.png
+2026-04-30 11:30:25,276 | INFO | agent.executor | Executing step | index=4 | step=video
+2026-04-30 11:30:25,277 | INFO | tools.video_tool | Video generated | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_004.mp4
+2026-04-30 11:30:25,277 | INFO | agent.executor | Content item generated | index=4 | result={'topic': '短视频选题 4：生成适合短视频平台的内容的高效流程', 'script': '开场：你是否也在关注「短视频选题 4：生成适合短视频平台的内容的高效流程」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_004.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_004.mp4'}
+2026-04-30 11:30:25,277 | INFO | agent.executor | Starting content item | index=5 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:25,277 | INFO | agent.executor | Executing step | index=5 | step=topic
+2026-04-30 11:30:25,277 | INFO | agent.executor | Executing step | index=5 | step=script
+2026-04-30 11:30:25,277 | INFO | tools.ai_writer | Generating script | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | use_openai=False
+2026-04-30 11:30:25,277 | INFO | agent.executor | Executing step | index=5 | step=image
+2026-04-30 11:30:25,281 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_005.png
+2026-04-30 11:30:25,281 | INFO | agent.executor | Executing step | index=5 | step=video
+2026-04-30 11:30:25,282 | INFO | tools.video_tool | Video generated | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_005.mp4
+2026-04-30 11:30:25,282 | INFO | agent.executor | Content item generated | index=5 | result={'topic': '短视频选题 5：生成适合短视频平台的内容的案例拆解', 'script': '开场：你是否也在关注「短视频选题 5：生成适合短视频平台的内容的案例拆解」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_005.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_005.mp4'}
+2026-04-30 11:30:25,282 | INFO | agent.executor | All content items generated | total=5
+2026-04-30 11:30:25,282 | INFO | agent.brain | Execution completed | generated=5
+2026-04-30 11:30:25,285 | INFO | __main__ | Agent finished | output=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\data.json | items=5
+2026-04-30 11:30:34,714 | INFO | __main__ | Agent started | goal=生成适合短视频平台的内容 | count=5
+2026-04-30 11:30:34,715 | INFO | agent.brain | Brain received goal | goal=生成适合短视频平台的内容 | count=5
+2026-04-30 11:30:34,715 | INFO | agent.planner | Planner created workflow | goal=生成适合短视频平台的内容 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:34,715 | INFO | agent.brain | Plan created | steps=topic -> script -> image -> video
+2026-04-30 11:30:34,716 | INFO | agent.executor | Starting content item | index=1 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:34,716 | INFO | agent.executor | Executing step | index=1 | step=topic
+2026-04-30 11:30:34,716 | INFO | agent.executor | Executing step | index=1 | step=script
+2026-04-30 11:30:34,716 | INFO | tools.ai_writer | Generating script | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | use_openai=False
+2026-04-30 11:30:34,716 | INFO | agent.executor | Executing step | index=1 | step=image
+2026-04-30 11:30:34,721 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_001.png
+2026-04-30 11:30:34,721 | INFO | agent.executor | Executing step | index=1 | step=video
+2026-04-30 11:30:34,723 | INFO | tools.video_tool | Video generated | topic=短视频选题 1：生成适合短视频平台的内容的实用方法 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_001.mp4
+2026-04-30 11:30:34,723 | INFO | agent.executor | Content item generated | index=1 | result={'topic': '短视频选题 1：生成适合短视频平台的内容的实用方法', 'script': '开场：你是否也在关注「短视频选题 1：生成适合短视频平台的内容的实用方法」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_001.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_001.mp4'}
+2026-04-30 11:30:34,725 | INFO | agent.executor | Starting content item | index=2 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:34,725 | INFO | agent.executor | Executing step | index=2 | step=topic
+2026-04-30 11:30:34,725 | INFO | agent.executor | Executing step | index=2 | step=script
+2026-04-30 11:30:34,725 | INFO | tools.ai_writer | Generating script | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | use_openai=False
+2026-04-30 11:30:34,726 | INFO | agent.executor | Executing step | index=2 | step=image
+2026-04-30 11:30:34,728 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_002.png
+2026-04-30 11:30:34,728 | INFO | agent.executor | Executing step | index=2 | step=video
+2026-04-30 11:30:34,730 | INFO | tools.video_tool | Video generated | topic=短视频选题 2：生成适合短视频平台的内容的避坑指南 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_002.mp4
+2026-04-30 11:30:34,731 | INFO | agent.executor | Content item generated | index=2 | result={'topic': '短视频选题 2：生成适合短视频平台的内容的避坑指南', 'script': '开场：你是否也在关注「短视频选题 2：生成适合短视频平台的内容的避坑指南」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_002.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_002.mp4'}
+2026-04-30 11:30:34,731 | INFO | agent.executor | Starting content item | index=3 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:34,732 | INFO | agent.executor | Executing step | index=3 | step=topic
+2026-04-30 11:30:34,732 | INFO | agent.executor | Executing step | index=3 | step=script
+2026-04-30 11:30:34,732 | INFO | tools.ai_writer | Generating script | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | use_openai=False
+2026-04-30 11:30:34,732 | INFO | agent.executor | Executing step | index=3 | step=image
+2026-04-30 11:30:34,735 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_003.png
+2026-04-30 11:30:34,736 | INFO | agent.executor | Executing step | index=3 | step=video
+2026-04-30 11:30:34,739 | INFO | tools.video_tool | Video generated | topic=短视频选题 3：生成适合短视频平台的内容的新手入门 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_003.mp4
+2026-04-30 11:30:34,739 | INFO | agent.executor | Content item generated | index=3 | result={'topic': '短视频选题 3：生成适合短视频平台的内容的新手入门', 'script': '开场：你是否也在关注「短视频选题 3：生成适合短视频平台的内容的新手入门」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_003.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_003.mp4'}
+2026-04-30 11:30:34,740 | INFO | agent.executor | Starting content item | index=4 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:34,740 | INFO | agent.executor | Executing step | index=4 | step=topic
+2026-04-30 11:30:34,740 | INFO | agent.executor | Executing step | index=4 | step=script
+2026-04-30 11:30:34,740 | INFO | tools.ai_writer | Generating script | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | use_openai=False
+2026-04-30 11:30:34,740 | INFO | agent.executor | Executing step | index=4 | step=image
+2026-04-30 11:30:34,745 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_004.png
+2026-04-30 11:30:34,745 | INFO | agent.executor | Executing step | index=4 | step=video
+2026-04-30 11:30:34,748 | INFO | tools.video_tool | Video generated | topic=短视频选题 4：生成适合短视频平台的内容的高效流程 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_004.mp4
+2026-04-30 11:30:34,748 | INFO | agent.executor | Content item generated | index=4 | result={'topic': '短视频选题 4：生成适合短视频平台的内容的高效流程', 'script': '开场：你是否也在关注「短视频选题 4：生成适合短视频平台的内容的高效流程」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_004.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_004.mp4'}
+2026-04-30 11:30:34,748 | INFO | agent.executor | Starting content item | index=5 | plan=['topic', 'script', 'image', 'video']
+2026-04-30 11:30:34,749 | INFO | agent.executor | Executing step | index=5 | step=topic
+2026-04-30 11:30:34,749 | INFO | agent.executor | Executing step | index=5 | step=script
+2026-04-30 11:30:34,749 | INFO | tools.ai_writer | Generating script | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | use_openai=False
+2026-04-30 11:30:34,749 | INFO | agent.executor | Executing step | index=5 | step=image
+2026-04-30 11:30:34,752 | INFO | tools.image_tool | Cover image generated | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\images\cover_005.png
+2026-04-30 11:30:34,752 | INFO | agent.executor | Executing step | index=5 | step=video
+2026-04-30 11:30:34,755 | INFO | tools.video_tool | Video generated | topic=短视频选题 5：生成适合短视频平台的内容的案例拆解 | path=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\videos\video_005.mp4
+2026-04-30 11:30:34,756 | INFO | agent.executor | Content item generated | index=5 | result={'topic': '短视频选题 5：生成适合短视频平台的内容的案例拆解', 'script': '开场：你是否也在关注「短视频选题 5：生成适合短视频平台的内容的案例拆解」？\n痛点：很多人知道方向，却不知道如何快速开始。\n内容：第一，先明确目标人群；第二，拆出三个最关键卖点；第三，用一个真实场景讲清楚价值。\n结尾：如果你想提升内容效率，可以从今天这一步开始执行。', 'image': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\images\\cover_005.png', 'video': 'C:\\Users\\戴尔poision\\Desktop\\GitHub\\ai-content-agent\\output\\videos\\video_005.mp4'}
+2026-04-30 11:30:34,756 | INFO | agent.executor | All content items generated | total=5
+2026-04-30 11:30:34,756 | INFO | agent.brain | Execution completed | generated=5
+2026-04-30 11:30:34,760 | INFO | __main__ | Agent finished | output=C:\Users\戴尔poision\Desktop\GitHub\ai-content-agent\output\data.json | items=5
