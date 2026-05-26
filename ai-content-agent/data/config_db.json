@@ -1,0 +1,128 @@
+{
+  "providers": [
+    {
+      "id": 1,
+      "name": "openai",
+      "display_name": "OpenAI",
+      "base_url": "https://api.openai.com/v1",
+      "model_types": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "deepseek",
+      "display_name": "DeepSeek",
+      "base_url": "https://api.deepseek.com/v1",
+      "model_types": [
+        "text"
+      ],
+      "api_key": "sk-68309880264b48f9b031d59af77a056a"
+    },
+    {
+      "id": 3,
+      "name": "anthropic",
+      "display_name": "Anthropic (Claude)",
+      "base_url": "https://api.anthropic.com/v1",
+      "model_types": [
+        "text"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "volcengine",
+      "display_name": "火山引擎",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "model_types": [
+        "text",
+        "image",
+        "video"
+      ],
+      "api_key": "ark-c620c6ed-00c9-4abc-948c-cbe335d9d4c2-65f9d"
+    },
+    {
+      "id": 5,
+      "name": "gemini",
+      "display_name": "Google Gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "model_types": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "dashscope",
+      "display_name": "阿里云百炼 (Qwen)",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model_types": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "kling",
+      "display_name": "Kling (可灵)",
+      "base_url": "https://klingai.com/api/v1",
+      "model_types": [
+        "video"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": 1,
+      "provider_id": 2,
+      "provider_name": "deepseek",
+      "model_name": "deepseek-v4-pro",
+      "model_type": "text",
+      "api_key": "sk-68309880264b48f9b031d59af77a056a",
+      "base_url": "https://api.deepseek.com/v1",
+      "is_default": false,
+      "enabled": true,
+      "created_at": "2026-05-10T11:26:09.773587"
+    },
+    {
+      "id": 2,
+      "provider_id": 4,
+      "provider_name": "volcengine",
+      "model_name": "doubao-seedream-4-0-250828",
+      "model_type": "image",
+      "api_key": "ark-c620c6ed-00c9-4abc-948c-cbe335d9d4c2-65f9d",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "is_default": false,
+      "enabled": true,
+      "created_at": "2026-05-10T11:56:09.063353"
+    },
+    {
+      "id": 3,
+      "provider_id": 4,
+      "provider_name": "volcengine",
+      "model_name": "doubao-seed-2-0-pro-260215",
+      "model_type": "video",
+      "api_key": "ark-c620c6ed-00c9-4abc-948c-cbe335d9d4c2-65f9d",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "is_default": false,
+      "enabled": true,
+      "created_at": "2026-05-10T11:57:21.871424"
+    },
+    {
+      "id": 4,
+      "provider_id": 2,
+      "provider_name": "deepseek",
+      "model_name": "deepseek-v4-flash",
+      "model_type": "text",
+      "api_key": "sk-68309880264b48f9b031d59af77a056a",
+      "base_url": "https://api.deepseek.com/v1",
+      "is_default": false,
+      "enabled": true,
+      "created_at": "2026-05-10T11:58:26.653167"
+    }
+  ],
+  "version": 1
+}

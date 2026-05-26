@@ -1,3 +1,24 @@
+# OpenAI
 openai
-moviepy
+
+# Anthropic (Claude)
+anthropic
+
+# Google (Gemini)
+google-generativeai
+
+# Alibaba Cloud (DashScope / Qwen)
+dashscope
+
+# Media
 pillow
+imageio
+imageio-ffmpeg
+numpy
+
+# Web
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+requests
